@@ -1,94 +1,264 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rizwan | Portfolio</title>
 
-  <!-- Bootstrap CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
-  <link rel="stylesheet" href="style.css">
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
+  <div class="cursor-glow"></div>
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
 
-<!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-dark custom-nav py-3">
-  <div class="container-fluid">
-    
-    <a class="navbar-brand fw-semibold" href="#">Rizwan Ansari</a>
+    <!-- Background -->
+    <div class="bg"></div>
 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+    <!-- Navbar -->
 
-    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-      <ul class="navbar-nav gap-4">
-        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Photo</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">About Me</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
-      </ul>
+    <header>
 
-      <div class="ms-4">
-        <i class="bi bi-list" style="font-size: 20px;"></i>
-      </div>
-    </div>
+        <nav>
 
-  </div>
-</nav>
+            <h2 class="logo">RA</h2>
 
+            <ul>
 
-<!-- MAIN SECTION -->
-<div class="container-fluid main-section">
+                <li><a href="#home">Home</a></li>
 
-  <div class="row g-0">
+                <li><a href="#about">About</a></li>
 
-    <!-- LEFT IMAGE -->
-    <div class="col-lg-5">
-      <img src="./a109942e-40d7-47ed-ba77-16d0f51c7168.jpg"
-           class="img-fluid left-img" alt="American Businessman">
-    </div>
+                <li><a href="#skills">Skills</a></li>
 
-    <!-- RIGHT CONTENT -->
-    <div class="col-lg-7 content-box d-flex align-items-center">
-      <div class="px-5">
+                <li><a href="#projects">Projects</a></li>
 
-        <h1 class="main-title">
-          My -----------------------------<br> Portfolio
-        </h1>
+                <li><a href="#contact">Contact</a></li>
 
-        <p class="text-muted">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-          dolore magna aliqua. Ut enim ad minim veniam.
-        </p>
+            </ul>
 
-        <div class="d-flex align-items-center gap-3 mt-4">
-          <button class="btn explore-btn px-4 py-2">Explore Now</button>
-
-          <div class="d-flex align-items-center gap-2 play-wrapper">
-            <div class="play-icon">
-              <i class="bi bi-play-fill"></i>
+            <div class="menu">
+                <i class="fa-solid fa-bars"></i>
             </div>
-            <span class="text-white small">Play Video</span>
-          </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Hero -->
+
+    <section id="home" class="hero">
+
+        <div class="left">
+
+            <h3>Hello 👋</h3>
+
+            <h1>I'm <span>Rizwan Ansari</span></h1>
+
+            <h2>I am a <span id="typing"></span></h2>
+
+            <p>
+
+                Passionate Front-End Developer creating modern,
+                responsive and attractive websites using HTML,
+                CSS and JavaScript.
+
+            </p>
+
+            <div class="buttons">
+
+                <a href="#projects" class="btn">
+                    View Work
+                </a>
+
+                <a href="#contact" class="btn2">
+                    Contact Me
+                </a>
+
+            </div>
+
         </div>
 
-        <p class="page small text-muted mt-5">Page | 01</p>
+        <div class="right">
 
-      </div>
-    </div>
+            <div class="image-box">
 
-  </div>
+                <img src="image.jpg" alt="Profile" class="profile-image">
 
-</div>
+            </div>
 
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+
+    <section id="about" class="about">
+
+        <h2>About Me</h2>
+
+        <div class="about-box">
+
+            <p>
+
+                I'm a passionate Web Developer who enjoys building
+                beautiful, fast and responsive websites.
+
+                My goal is to become a professional Front-End
+                Developer and work with modern technologies.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills -->
+
+    <section id="skills">
+
+        <h2>Skills</h2>
+
+        <div class="skills">
+
+            <div class="card">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML5</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS3</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-bootstrap"></i>
+                <h3>Bootstrap</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-react"></i>
+                <h3>React</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-github"></i>
+                <h3>GitHub</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Projects -->
+
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project">
+
+                <img src="images/project1.png">
+
+                <h3>Food Website</h3>
+
+                <p>Responsive food recipe website.</p>
+
+            </div>
+
+            <div class="project">
+
+                <img src="images/project2.png">
+
+                <h3>Weather App</h3>
+
+                <p>Weather app using API.</p>
+
+            </div>
+
+            <div class="project">
+
+                <img src="images/project3.png">
+
+                <h3>Portfolio</h3>
+
+                <p>Personal portfolio website.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>Contact</h2>
+
+        <form>
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Your Email">
+
+            <textarea placeholder="Message"></textarea>
+
+            <button>Send Message</button>
+
+        </form>
+
+    </section>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Rizwan Ansari | All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+
+    <!-- Back To Top -->
+
+    <button id="topBtn">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <script src="script.js"></script>
 
 </body>
 </html>
